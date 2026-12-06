@@ -1,10 +1,10 @@
-# hey, i'm Bhaskar 👋
+# hello ;)
 
 CS student who likes trying things out, building random projects and figuring out how stuff works.
 
 Usually coding something, debugging something, or starting another project before finishing the last one.
 
-### 🧰 Things I use
+###  Things I use
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -13,7 +13,7 @@ Usually coding something, debugging something, or starting another project befor
 [![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)](https://www.selenium.dev/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 
-### 📁 A few things I've made
+###  A few things I've made
 
 <table>
   <tr>
