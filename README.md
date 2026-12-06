@@ -1,6 +1,10 @@
-## hello ;)
+<table>
+<tr>
+<td width="68%" valign="top">
 
-trying things out, building random projects and figuring out how stuff works.
+# hello ;)
+
+CS student who likes trying things out, building random projects and figuring out how stuff works.
 
 Usually coding something, debugging something, or starting another project before finishing the last one.
 
@@ -11,18 +15,49 @@ Usually coding something, debugging something, or starting another project befor
 **A few things I've made:**
 
 <table>
-  <tr>
-    <td width="50%"><a href="https://github.com/Flatron07/Tomato-Offline-delivery-system"><strong> Tomato</strong></a><br><sub>Food ordering desktop app</sub></td>
-    <td width="50%"><a href="https://github.com/Flatron07/CBSE-Result-Mass-Extractor"><strong> CBSE Result Extractor</strong></a><br><sub>Browser automation</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Flatron07/Local-YT-clipper"><strong> Local YT Clipper</strong></a><br><sub>Local video clipping tool</sub></td>
-    <td><a href="https://github.com/Flatron07/ethical-supply-chain-tycoon"><strong> Ethical Supply Chain Tycoon</strong></a><br><sub>Business simulation game</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Flatron07/cs-learning-roadmap"><strong>🗺️ CS Learning Roadmap</strong></a><br><sub>Organising my CS learning</sub></td>
-    <td><a href="https://github.com/Flatron07/Zolo-runner"><strong>🏃 Zolo Runner</strong></a><br><sub>A small web experiment</sub></td>
-  </tr>
+<tr>
+<td width="50%"><a href="https://github.com/Flatron07/Tomato-Offline-delivery-system"><strong>🍅 Tomato</strong></a><br><sub>Food ordering desktop app</sub></td>
+<td width="50%"><a href="https://github.com/Flatron07/CBSE-Result-Mass-Extractor"><strong>📄 CBSE Result Extractor</strong></a><br><sub>Browser automation</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Flatron07/Local-YT-clipper"><strong>🎬 Local YT Clipper</strong></a><br><sub>Local video clipping tool</sub></td>
+<td><a href="https://github.com/Flatron07/ethical-supply-chain-tycoon"><strong>🎮 Ethical Supply Chain Tycoon</strong></a><br><sub>Business simulation game</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Flatron07/cs-learning-roadmap"><strong>🗺️ CS Learning Roadmap</strong></a><br><sub>Organising my CS learning</sub></td>
+<td><a href="https://github.com/Flatron07/Zolo-runner"><strong>🏃 Zolo Runner</strong></a><br><sub>A small web experiment</sub></td>
+</tr>
 </table>
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/bha5kar_negi/) [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/flatron2161/) [![Replit](https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white)](https://replit.com/@negibhaskar609)
+
+</td>
+<td width="32%" align="center" valign="middle">
+
+### pixel cat
+
+<pre>
+             /\_/\
+        .---( o.o )---.
+       /   =  ^  =    \
+      /  .-========-.  \
+     |  /  0xCA7    \  |
+     | |  {meow();}  | |
+     | |  0101 1010  | |
+     |  \  byte[]   /  |
+      \  '--------'  /
+       '._  ____  _.'
+          /|    |\
+     .:::/_|____|_\:::.
+       /  /      \  \
+      /__/        \__\
+       ||  0xFF   ||
+       ||________||
+      /_/        \_\
+</pre>
+
+<sub>built from bytes · powered by curiosity</sub>
+
+</td>
+</tr>
+</table>
