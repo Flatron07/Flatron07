@@ -34,13 +34,11 @@ Usually coding something, debugging something, or starting another project befor
 </td>
 <td width="32%" align="center" valign="middle">
 
-## pixel ART
+
 <pre>
 <img width="570" height="142" alt="image" src="https://github.com/user-attachments/assets/8e81499a-1553-4a38-aedd-5c67fcb6c671" />
 
 </pre>
-
-<sub>built from bytes · powered by curiosity</sub>
 
 </td>
 </tr>
