@@ -34,8 +34,7 @@ Usually coding something, debugging something, or starting another project befor
 </td>
 <td width="32%" align="center" valign="middle">
 
-### pixel cat
-
+## pixel ART
 <pre>
              /\_/\
         .---( o.o )---.
