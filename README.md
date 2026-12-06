@@ -4,7 +4,7 @@
 
 # hello ;)
 
-CS student who likes trying things out, building random projects and figuring out how stuff works.
+trying things out, building random projects and figuring out how stuff works.
 
 Usually coding something, debugging something, or starting another project before finishing the last one.
 
