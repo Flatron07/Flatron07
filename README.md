@@ -1,8 +1,6 @@
-# Hi, I'm Bhaskar Negi 
+# Hello,
+Just a guy who gets random ideas and tries to make them work.
 
- Software, Embedded Systems & Cybersecurity Enthusiast
-
-I build practical software, embedded tools, and security-focused projects using Python, ESP32, Arduino, and modern web technologies.
-
-### Education 
-~
+Most of my projects involve curiosity, experimentation, and a little help from AI. 
+Building random projects, experimenting and breaking stuff
+Currently learning. Occasionally building. Frequently confused.
