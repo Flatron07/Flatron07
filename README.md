@@ -4,8 +4,7 @@ CS student who likes trying things out, building random projects and figuring ou
 
 Usually coding something, debugging something, or starting another project before finishing the last one.
 
-### 🧩 Tech I've used
-
+### 🧰 My toolbox
 
 
 
@@ -14,11 +13,11 @@ Usually coding something, debugging something, or starting another project befor
 \
 
 
-### 📂 A few things I've made
+### 📁 Some things I've made
 
-\<table> \<tr> \<td width="50%"> \<h3>\<a href="[https://github.com/Flatron07/Tomato-Offline-delivery-system](https://github.com/Flatron07/Tomato-Offline-delivery-system)">🍅 Tomato\</a>\</h3> \<p>A food ordering desktop app.\</p> \</td> \<td width="50%"> \<h3>\<a href="[https://github.com/Flatron07/CBSE-Result-Mass-Extractor](https://github.com/Flatron07/CBSE-Result-Mass-Extractor)">📄 CBSE Result Extractor\</a>\</h3> \<p>Automating repetitive browser tasks.\</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3>\<a href="[https://github.com/Flatron07/Local-YT-clipper](https://github.com/Flatron07/Local-YT-clipper)">🎬 Local YT Clipper\</a>\</h3> \<p>A locally hosted video clipping tool.\</p> \</td> \<td width="50%"> \<h3>\<a href="[https://github.com/Flatron07/ethical-supply-chain-tycoon](https://github.com/Flatron07/ethical-supply-chain-tycoon)">🎮 Ethical Supply Chain Tycoon\</a>\</h3> \<p>A little business simulation game.\</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3>\<a href="[https://github.com/Flatron07/cs-learning-roadmap](https://github.com/Flatron07/cs-learning-roadmap)">🗺️ CS Learning Roadmap\</a>\</h3> \<p>Trying to organise my learning journey.\</p> \</td> \<td width="50%"> \<h3>\<a href="[https://github.com/Flatron07/Zolo-runner](https://github.com/Flatron07/Zolo-runner)">🏃 Zolo Runner\</a>\</h3> \<p>One of my web experiments.\</p> \</td> \</tr> \</table>
+\<table>   \<tr>     \<td width="50%">       \<a href="[https://github.com/Flatron07/Tomato-Offline-delivery-system](https://github.com/Flatron07/Tomato-Offline-delivery-system)">         \<strong>🍅 Tomato ↗\</strong>       \</a>       \<br/>       A desktop food ordering app built with Python.       \<br/>\<br/>       \<sub>Python · Tkinter · MySQL\</sub>     \</td>     \<td width="50%">       \<a href="[https://github.com/Flatron07/CBSE-Result-Mass-Extractor](https://github.com/Flatron07/CBSE-Result-Mass-Extractor)">         \<strong>📄 CBSE Result Extractor ↗\</strong>       \</a>       \<br/>       Automating repetitive browser tasks.       \<br/>\<br/>       \<sub>Python · Selenium\</sub>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<a href="[https://github.com/Flatron07/Local-YT-clipper](https://github.com/Flatron07/Local-YT-clipper)">         \<strong>🎬 Local YT Clipper ↗\</strong>       \</a>       \<br/>       A locally hosted video clipping tool.       \<br/>\<br/>       \<sub>Python · Flask\</sub>     \</td>     \<td width="50%">       \<a href="[https://github.com/Flatron07/ethical-supply-chain-tycoon](https://github.com/Flatron07/ethical-supply-chain-tycoon)">         \<strong>🎮 Ethical Supply Chain Tycoon ↗\</strong>       \</a>       \<br/>       A little business simulation game.       \<br/>\<br/>       \<sub>HTML · Web\</sub>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<a href="[https://github.com/Flatron07/cs-learning-roadmap](https://github.com/Flatron07/cs-learning-roadmap)">         \<strong>🗺️ CS Learning Roadmap ↗\</strong>       \</a>       \<br/>       Trying to organise my CS learning journey.       \<br/>\<br/>       \<sub>Learning · Documentation\</sub>     \</td>     \<td width="50%">       \<a href="[https://github.com/Flatron07/Zolo-runner](https://github.com/Flatron07/Zolo-runner)">         \<strong>🏃 Zolo Runner ↗\</strong>       \</a>       \<br/>       One of my little web experiments.       \<br/>\<br/>       \<sub>TypeScript · Web\</sub>     \</td>   \</tr> \</table>
 
-### 🌐 Find me elsewhere
+### 🌐 Around the internet
 
 
 
