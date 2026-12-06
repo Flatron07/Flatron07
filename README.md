@@ -2,11 +2,21 @@
 <tr>
 <td width="68%" valign="top">
 
-# hello ;)
+## hello ;)
 
-trying things out, building random projects and figuring out how stuff works.
+
+<div  id="header"  align="center">
+
+<a  href="https://github.com/Flatron07">
+
+<img  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF00&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I'm+Bhaskar.;I+Build+random+things...;Mostly+using+AI+:)"  alt="Typing SVG"  />
+
+</a>
+
+</div>
 
 Usually coding something, debugging something, or starting another project before finishing the last one.
+
 
 **Things I've used:**
 
@@ -34,15 +44,11 @@ Usually coding something, debugging something, or starting another project befor
 </td>
 <td width="32%" align="center" valign="middle">
 
-
 <pre>
 <img width="570" height="142" alt="image" src="https://github.com/user-attachments/assets/8e81499a-1553-4a38-aedd-5c67fcb6c671" />
 <img width="1200" height="2133" alt="image" src="https://github.com/user-attachments/assets/3e47f28a-c7e1-47f1-8165-d0d0f9625479" />
 
-
-
 </pre>
-
 </td>
 </tr>
 </table>
