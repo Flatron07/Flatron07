@@ -9,7 +9,7 @@
 
 <a  href="https://github.com/Flatron07">
 
-<img  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF00&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I'm+Bhaskar.;I+Build+random+things...;Mostly+using+AI+:)"  alt="Typing SVG"  />
+<img  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF00&center=true&vCenter=true&width=700&lines=Hello+World!,+I'm+Bhaskar.;I+Build+random+things...;Mostly+using+AI+:)"  alt="Typing SVG"  />
 
 </a>
 
