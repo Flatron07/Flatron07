@@ -36,39 +36,8 @@ Usually coding something, debugging something, or starting another project befor
 
 ## pixel ART
 <pre>
-# 16x16 pixel art - one hex color (or None) per pixel
-PIXELS = [
-    [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None],
-    [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None],
-    [None, None, None, "#e43b44", "#e43b44", "#e43b44", None, None, None, None, "#e43b44", "#e43b44", "#e43b44", None, None, None],
-    [None, None, "#e43b44", "#ffffff", "#ffffff", "#e43b44", "#e43b44", None, None, "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", None, None],
-    [None, "#e43b44", "#e43b44", "#ffffff", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", None],
-    [None, "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", None],
-    [None, "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", None],
-    [None, None, "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", None, None],
-    [None, None, None, "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", "#e43b44", None, None, None],
-    [None, None, None, None, "#a22633", "#a22633", "#a22633", "#a22633", "#a22633", "#a22633", "#a22633", "#a22633", None, None, None, None],
-    [None, None, None, None, None, "#a22633", "#a22633", "#a22633", "#a22633", "#a22633", "#a22633", None, None, None, None, None],
-    [None, None, None, None, None, None, "#a22633", "#a22633", "#a22633", "#a22633", None, None, None, None, None, None],
-    [None, None, None, None, None, None, None, "#a22633", "#a22633", None, None, None, None, None, None, None],
-    [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None],
-    [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None],
-    [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None],
-]
+<img width="570" height="142" alt="image" src="https://github.com/user-attachments/assets/8e81499a-1553-4a38-aedd-5c67fcb6c671" />
 
-# Render to a PNG with Pillow:  pip install pillow
-from PIL import Image
-
-SCALE = 16
-img = Image.new("RGBA", (16, 16))
-for y, row in enumerate(PIXELS):
-    for x, color in enumerate(row):
-        if color:
-            r, g, b = (int(color[i : i + 2], 16) for i in (1, 3, 5))
-            img.putpixel((x, y), (r, g, b, 255))
-img = img.resize((16 * SCALE, 16 * SCALE), Image.NEAREST)
-img.save("pixel_art.png")
-print("saved pixel_art.png")
 </pre>
 
 <sub>built from bytes · powered by curiosity</sub>
