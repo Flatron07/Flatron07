@@ -16,16 +16,16 @@ Usually coding something, debugging something, or starting another project befor
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/Flatron07/Tomato-Offline-delivery-system"><strong>🍅 Tomato</strong></a><br><sub>Food ordering desktop app</sub></td>
-<td width="50%"><a href="https://github.com/Flatron07/CBSE-Result-Mass-Extractor"><strong>📄 CBSE Result Extractor</strong></a><br><sub>Browser automation</sub></td>
+<td width="50%"><a href="https://github.com/Flatron07/Tomato-Offline-delivery-system"><strong> Tomato</strong></a><br><sub>Food ordering desktop app</sub></td>
+<td width="50%"><a href="https://github.com/Flatron07/CBSE-Result-Mass-Extractor"><strong> CBSE Result Extractor</strong></a><br><sub>Browser automation</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Flatron07/Local-YT-clipper"><strong>🎬 Local YT Clipper</strong></a><br><sub>Local video clipping tool</sub></td>
-<td><a href="https://github.com/Flatron07/ethical-supply-chain-tycoon"><strong>🎮 Ethical Supply Chain Tycoon</strong></a><br><sub>Business simulation game</sub></td>
+<td><a href="https://github.com/Flatron07/Local-YT-clipper"><strong> Local YT Clipper</strong></a><br><sub>Local video clipping tool</sub></td>
+<td><a href="https://github.com/Flatron07/ethical-supply-chain-tycoon"><strong> Ethical Supply Chain Tycoon</strong></a><br><sub>Business simulation game</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Flatron07/cs-learning-roadmap"><strong>🗺️ CS Learning Roadmap</strong></a><br><sub>Organising my CS learning</sub></td>
-<td><a href="https://github.com/Flatron07/Zolo-runner"><strong>🏃 Zolo Runner</strong></a><br><sub>A small web experiment</sub></td>
+<td><a href="https://github.com/Flatron07/cs-learning-roadmap"><strong> CS Learning Roadmap</strong></a><br><sub>Organising my CS learning</sub></td>
+<td><a href="https://github.com/Flatron07/Zolo-runner"><strong> Zolo Runner</strong></a><br><sub>A small web experiment</sub></td>
 </tr>
 </table>
 
@@ -37,6 +37,9 @@ Usually coding something, debugging something, or starting another project befor
 
 <pre>
 <img width="570" height="142" alt="image" src="https://github.com/user-attachments/assets/8e81499a-1553-4a38-aedd-5c67fcb6c671" />
+<img width="1200" height="2133" alt="image" src="https://github.com/user-attachments/assets/3e47f28a-c7e1-47f1-8165-d0d0f9625479" />
+
+
 
 </pre>
 
